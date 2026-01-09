@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница с видео - Практическая работа №6</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <h1>Страница с видео</h1>
+    </header>
+
+    <!-- Панель навигации -->
+    <nav>
+        <ul>
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="page1.html">Страница 1</a></li>
+            <li><a href="page2.html">Страница 2</a></li>
+            <li><a href="page3.html">Страница 3</a></li>
+        </ul>
+    </nav>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Содержимое страницы -->
+        <div class="content">
+            <h2>Видео проигрыватель</h2>
+            <p>На этой странице размещен элемент для воспроизведения видео файла.</p>
+            
+            <div class="video-player">
+                <h3>Воспроизведение видео файла</h3>
+                <video controls width="600">
+                    <source src="../video/video.mp4" type="video/mp4">
+                    <source src="../video/video.webm" type="video/webm">
+                    Ваш браузер не поддерживает видео элементы.
+                </video>
+                <p>Видео файл воспроизводится с использованием тега &lt;video&gt;</p>
+            </div>
+        </div>
+
+        <!-- Боковая панель -->
+        <aside>
+            <h3>О видео</h3>
+            <p>Для воспроизведения используется HTML5 video элемент.</p>
+        </aside>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <p>&copy; 2025 Практическая работа №6</p>
+    </footer>
+</body>
+</html>

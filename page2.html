@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница с аудио - Практическая работа №6</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <h1>Страница с аудио</h1>
+    </header>
+
+    <!-- Панель навигации -->
+    <nav>
+        <ul>
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="page1.html">Страница 1</a></li>
+            <li><a href="page2.html">Страница 2</a></li>
+            <li><a href="page3.html">Страница 3</a></li>
+        </ul>
+    </nav>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Содержимое страницы -->
+        <div class="content">
+            <h2>Аудио проигрыватель</h2>
+            <p>На этой странице размещен элемент для воспроизведения звукового файла.</p>
+            
+            <div class="audio-player">
+                <h3>Воспроизведение аудио файла</h3>
+                <audio controls>
+                    <source src="../audio/sound.mp3" type="audio/mpeg">
+                    <source src="../audio/sound.ogg" type="audio/ogg">
+                    Ваш браузер не поддерживает аудио элементы.
+                </audio>
+                <p>Аудио файл воспроизводится с использованием тега &lt;audio&gt;</p>
+            </div>
+        </div>
+
+        <!-- Боковая панель -->
+        <aside>
+            <h3>Об аудио</h3>
+            <p>Для воспроизведения используется HTML5 audio элемент.</p>
+        </aside>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <p>&copy; 2025 Практическая работа №6</p>
+    </footer>
+</body>
+</html>
